@@ -102,9 +102,16 @@ full disclosure, including representative prompts, for reproducibility.
 
 ## Citation
 If you use this pipeline, please cite the manuscript and this deposit
-(DOI: [10.5281/zenodo.23035383](https://doi.org/10.5281/zenodo.23035383); see
+(DOI: [10.5281/zenodo.25358854](https://doi.org/10.5281/zenodo.25358854); see
 `CITATION.cff`), and cite **SAPP_DMX** (above) if you use the SEC analysis.
 
 ## Version history
+- v4 (2026-12-17): source data reorganised to match the figure and figure-supplement
+  structure of the manuscript, one folder per item with a README in each; Figure 2C rebuilt
+  as three per-well tables, one per assay, with colony PCR scored from every gel lane and the
+  control wells excluded from all counts; smaller redacted Figure 4A HDF5 carrying the columns
+  the figure script reads; His-tag westerns added as Figure 3-figure supplement 3 with their
+  raw instrument acquisitions; densitometry method replaced by a document describing what the
+  deposited script does; all scripts re-pointed and verified to run from the deposited files.
 - v3 (2026-09-29): added Figure 6 SPR source data (`data/Figure6 - source data/`); wording clean-up.
 - v1.1.0: initial public release.

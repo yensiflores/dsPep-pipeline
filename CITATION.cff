@@ -28,7 +28,7 @@ authors:
     affiliation: "Institute for Protein Design, University of Washington, USA"
 version: "v4"
 date-released: "2026-12-17"
-doi: "10.5281/zenodo.23035383"
+doi: "10.5281/zenodo.25358854"
 repository-code: "https://github.com/yensiflores/dsPep-pipeline"
 license:
   - MIT
