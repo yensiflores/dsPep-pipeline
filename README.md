@@ -102,7 +102,7 @@ full disclosure, including representative prompts, for reproducibility.
 
 ## Citation
 If you use this pipeline, please cite the manuscript and this deposit
-(DOI: [10.5281/zenodo.25358854](https://doi.org/10.5281/zenodo.25358854); see
+(this version, DOI: [10.5281/zenodo.25358854](https://doi.org/10.5281/zenodo.25358854); all versions: [10.5281/zenodo.21441296](https://doi.org/10.5281/zenodo.21441296); see
 `CITATION.cff`), and cite **SAPP_DMX** (above) if you use the SEC analysis.
 
 ## Version history
