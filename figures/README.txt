@@ -13,4 +13,4 @@ Figure6.png  SPR of representative designs (A-C)   [regenerate_figure6_SPR.py]
 
 Note: regenerate_sec_figures.py writes four panels. The fourth, MW vs retention
 (fig4D_mw_vs_retention), is supplementary Figure 3 - not part of Figure 4 - which is
-why its source data sits in data/Figure4_sFigure3_SourceData/.
+why its source data sits in data/Figure4 - source data/.

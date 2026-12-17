@@ -26,8 +26,8 @@ authors:
   - family-names: "Bhardwaj"
     given-names: "Gaurav"
     affiliation: "Institute for Protein Design, University of Washington, USA"
-version: "v3"
-date-released: "2026-09-29"
+version: "v4"
+date-released: "2026-12-17"
 doi: "10.5281/zenodo.23035383"
 repository-code: "https://github.com/yensiflores/dsPep-pipeline"
 license:

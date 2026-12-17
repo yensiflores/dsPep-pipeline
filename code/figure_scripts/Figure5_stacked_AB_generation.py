@@ -7,7 +7,7 @@ Panel B: free cysteine vs SEC yield.
 This is the script that produced the published Figure 5. Target colours are the
 explicit published palette (see COL); panels are ordered Target 2, 4, 5, 7, 8, 9.
 Reads the deposited, anonymised merged table:
-    data/Figure5_sFigure4_SourceData/Figure5_sec_ellman_merged.csv
+    data/Figure5 - source data/Figure5AB - SEC and Ellman merged.csv
 Runs against this deposit with no external inputs. Outputs Figure5_stacked_AB.{png,svg,pdf}
 next to this script.
 """
@@ -18,7 +18,7 @@ from matplotlib.gridspec import GridSpec
 import numpy as np, csv
 
 HERE = Path(__file__).resolve().parent
-MERGED = HERE.parent.parent / "data" / "Figure5_sFigure4_SourceData" / "Figure5_sec_ellman_merged.csv"
+MERGED = HERE.parent.parent / "data" / "Figure5 - source data" / "Figure5_sec_ellman_merged.csv"
 
 # Published palette (target -> hex) and display labels
 COL = {"Target4": "#1f77b4", "Target7": "#2ca02c", "Target9": "#9467bd",

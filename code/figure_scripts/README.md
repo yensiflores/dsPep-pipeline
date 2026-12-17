@@ -10,11 +10,11 @@ Each reads only deposited, anonymised data and writes its output next to itself.
 
 | Script | Figure / panel |
 |--------|----------------|
-| `Figure5_stacked_AB_generation.py` | **Figure 5 (authoritative).** A: free cysteine by target; B: free cysteine vs SEC yield. Published palette and panel order (Target 2, 4, 5, 7, 8, 9). Reads `../../data/Figure5_sFigure4_SourceData/Figure5_sec_ellman_merged.csv`. |
-| `regenerate_figure6_SPR.py` | Figure 6 — SPR sensorgrams (measured + global 1:1 fit). Reads `../../data/Figure6_SourceData/`. |
-| `../../data/Figure2_SourceData/Fig2C_cloning_efficiency_data/fig2_panelDE_generation.py` | Figure 2 D/E — transformation OD600 heatmap + cPCR/Sanger pass rates. Reads `Figure2_transformation_OD_test.csv` beside it. |
-| `../../data/Figure3_SourceData/densitometry_pct_total_lane.py` | Figure 3B — temperature-gel densitometry. Reads the gel image + box JSON beside it. |
-| `../../data/Figure4_sFigure3_SourceData/regenerate_sec_figures.py` | Figure 4 A–C + supplementary Figure 3 — SEC chromatogram overlay, yield histogram and per-target yields (Figure 4 A–C), plus MW vs retention (sFigure 3). Reads the anonymised `Figure4_SEC_traces_60variants_ANON.h5` beside it (per-well traces; target names anonymised, peptide sequences removed). |
+| `Figure5_stacked_AB_generation.py` | **Figure 5 (authoritative).** A: free cysteine by target; B: free cysteine vs SEC yield. Published palette and panel order (Target 2, 4, 5, 7, 8, 9). Reads `../../data/Figure5 - source data/Figure5AB - SEC and Ellman merged.csv`. |
+| `regenerate_figure6_SPR.py` | Figure 6 — SPR sensorgrams (measured + global 1:1 fit). Reads `../../data/Figure6 - source data/`. |
+| `../../data/Figure2 - source data/Figure2C - cloning efficiency data/Figure2Ci and 2Cii - figure generation.py` | Figure 2 D/E — transformation OD600 heatmap + cPCR/Sanger pass rates. Reads `the three per-assay CSVs beside it` beside it. |
+| `../../data/Figure3 - source data/Figure3B - densitometry analysis.py` | Figure 3B — temperature-gel densitometry. Reads the gel image + box JSON beside it. |
+| `../../data/Figure4 - source data/Figure4ABC and figure supplement 1 - figure generation.py` | Figure 4 A–C + supplementary Figure 3 — SEC chromatogram overlay, yield histogram and per-target yields (Figure 4 A–C), plus MW vs retention (sFigure 3). Reads the anonymised `Figure4A - SEC traces REDACTED.h5` beside it (per-well traces; target names anonymised, peptide sequences removed). |
 
 ## Provenance only (not runnable as shipped)
 
@@ -25,7 +25,7 @@ Each script carries a `PROVENANCE` header stating exactly what it needs.
 
 | Script | What it needs / produced |
 |--------|--------------------------|
-| `../../data/Figure5_sFigure4_SourceData/merge_sec_ellman_panelB.py` | Produced the deposited, anonymised `Figure5_sec_ellman_merged.csv` from the internal SEC dataframe + Ellman's unknowns (inputs not redistributed). |
+| `../../data/Figure5 - source data/Figure5B - merge SEC and Ellman.py` | Produced the deposited, anonymised `Figure5_sec_ellman_merged.csv` from the internal SEC dataframe + Ellman's unknowns (inputs not redistributed). |
 | `build_fig1_composite.py` | Composites the Figure 1 workflow schematic (`manuscript/SVG/Asset 1.svg`, not bundled) with matplotlib panels via `svgutils`. |
 
 ## Figure 5 — one authoritative script

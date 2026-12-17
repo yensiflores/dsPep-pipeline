@@ -1,0 +1,97 @@
+plate_well,strain,cell_volume_uL,condition,well_type,design,od600
+A1,BL21(DE3),50,"BL21(DE3), 50 uL",sample,1,0.584
+A2,BL21(DE3),50,"BL21(DE3), 50 uL",sample,3,0.536
+A3,BL21(DE3),50,"BL21(DE3), 50 uL",sample,5,0.58
+A4,BL21(DE3),50,"BL21(DE3), 50 uL",sample,7,0.568
+A5,BL21(DE3),50,"BL21(DE3), 50 uL",sample,9,0.562
+A6,BL21(DE3),50,"BL21(DE3), 50 uL",sample,11,0.567
+A7,BL21(DE3),50,"BL21(DE3), 50 uL",control,,0.26
+A8,BL21(DE3),50,"BL21(DE3), 50 uL",sample,15,0.595
+A9,BL21(DE3),50,"BL21(DE3), 50 uL",sample,17,0.56
+A10,BL21(DE3),50,"BL21(DE3), 50 uL",sample,19,0.518
+A11,BL21(DE3),50,"BL21(DE3), 50 uL",sample,21,0.527
+A12,BL21(DE3),50,"BL21(DE3), 50 uL",sample,23,0.496
+B1,BL21(DE3),50,"BL21(DE3), 50 uL",sample,2,0.525
+B2,BL21(DE3),50,"BL21(DE3), 50 uL",sample,4,0.141
+B3,BL21(DE3),50,"BL21(DE3), 50 uL",sample,6,0.5
+B4,BL21(DE3),50,"BL21(DE3), 50 uL",sample,8,0.496
+B5,BL21(DE3),50,"BL21(DE3), 50 uL",sample,10,0.49
+B6,BL21(DE3),50,"BL21(DE3), 50 uL",sample,12,0.485
+B7,BL21(DE3),50,"BL21(DE3), 50 uL",control,,0.426
+B8,BL21(DE3),50,"BL21(DE3), 50 uL",sample,16,0.398
+B9,BL21(DE3),50,"BL21(DE3), 50 uL",sample,18,0.539
+B10,BL21(DE3),50,"BL21(DE3), 50 uL",sample,20,0.092
+B11,BL21(DE3),50,"BL21(DE3), 50 uL",sample,22,0.52
+B12,BL21(DE3),50,"BL21(DE3), 50 uL",sample,24,0.475
+C1,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,1,0.101
+C2,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,3,0.116
+C3,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,5,0.162
+C4,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,7,0.116
+C5,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,9,0.005
+C6,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,11,0.161
+C7,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",control,,0.088
+C8,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,15,0.107
+C9,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,17,0.227
+C10,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,19,0.139
+C11,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,21,0.142
+C12,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,23,0.111
+D1,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,2,0.18
+D2,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,4,0.124
+D3,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,6,0.142
+D4,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,8,0.131
+D5,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,10,0.155
+D6,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,12,0.131
+D7,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",control,,0.113
+D8,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,16,0.122
+D9,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,18,0.135
+D10,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,20,0.099
+D11,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,22,0.168
+D12,Rosetta-gami 2,50,"Rosetta-gami 2, 50 uL",sample,24,0.153
+E1,BL21(DE3),25,"BL21(DE3), 25 uL",sample,1,0.415
+E2,BL21(DE3),25,"BL21(DE3), 25 uL",sample,3,0.444
+E3,BL21(DE3),25,"BL21(DE3), 25 uL",sample,5,0.525
+E4,BL21(DE3),25,"BL21(DE3), 25 uL",sample,7,0.388
+E5,BL21(DE3),25,"BL21(DE3), 25 uL",sample,9,0.4
+E6,BL21(DE3),25,"BL21(DE3), 25 uL",sample,11,0.566
+E7,BL21(DE3),25,"BL21(DE3), 25 uL",control,,0.063
+E8,BL21(DE3),25,"BL21(DE3), 25 uL",sample,15,0.625
+E9,BL21(DE3),25,"BL21(DE3), 25 uL",sample,17,0.34
+E10,BL21(DE3),25,"BL21(DE3), 25 uL",sample,19,0.483
+E11,BL21(DE3),25,"BL21(DE3), 25 uL",sample,21,0.509
+E12,BL21(DE3),25,"BL21(DE3), 25 uL",sample,23,0.558
+F1,BL21(DE3),25,"BL21(DE3), 25 uL",sample,2,0.506
+F2,BL21(DE3),25,"BL21(DE3), 25 uL",sample,4,0.089
+F3,BL21(DE3),25,"BL21(DE3), 25 uL",sample,6,0.449
+F4,BL21(DE3),25,"BL21(DE3), 25 uL",sample,8,0.479
+F5,BL21(DE3),25,"BL21(DE3), 25 uL",sample,10,0.454
+F6,BL21(DE3),25,"BL21(DE3), 25 uL",sample,12,0.525
+F7,BL21(DE3),25,"BL21(DE3), 25 uL",control,,0.396
+F8,BL21(DE3),25,"BL21(DE3), 25 uL",sample,16,0.474
+F9,BL21(DE3),25,"BL21(DE3), 25 uL",sample,18,0.605
+F10,BL21(DE3),25,"BL21(DE3), 25 uL",sample,20,0.099
+F11,BL21(DE3),25,"BL21(DE3), 25 uL",sample,22,0.678
+F12,BL21(DE3),25,"BL21(DE3), 25 uL",sample,24,0.597
+G1,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,1,0.025
+G2,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,3,0.092
+G3,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,5,0.312
+G4,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,7,0.374
+G5,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,9,0.362
+G6,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,11,0.413
+G7,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",control,,0.38
+G8,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,15,0.443
+G9,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,17,0.425
+G10,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,19,0.025
+G11,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,21,0.013
+G12,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,23,0.268
+H1,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,2,0.204
+H2,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,4,0.49
+H3,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,6,0.517
+H4,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,8,0.467
+H5,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,10,0.47
+H6,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,12,0.512
+H7,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",control,,0.444
+H8,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,16,0.065
+H9,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,18,0.3
+H10,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,20,0.077
+H11,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,22,0.313
+H12,Rosetta-gami 2,25,"Rosetta-gami 2, 25 uL",sample,24,0.519

@@ -10,7 +10,7 @@ so the methods can be reproduced end to end.
 | `ellmans_free-thiol_assay.pdf` | Ellman's assay for free-cysteine / disulphide-staple QC | `code/4_ellmans_analysis.ipynb` |
 
 The **Figure 3B densitometry method** (image analysis) is documented in
-`data/Figure3_SourceData/densitometry_method.pdf`, next to its script.
+`data/Figure3 - source data/Figure3B - densitometry method.md`, next to its script.
 
 ## Notes
 - The cloning protocol links to the expression-construct map on Benchling

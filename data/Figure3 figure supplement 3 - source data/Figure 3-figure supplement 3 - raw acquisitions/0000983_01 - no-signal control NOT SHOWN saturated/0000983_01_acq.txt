@@ -1,0 +1,34 @@
+#Properties Updated
+#Tue Apr 09 19:29:46 CDT 2024
+FocusPosition=0.00 mm
+InstrumentModel=Odyssey M
+UserInfo=yensi
+Chemi_ImageLibraryEntry={"lutMinVal"\:132.0,"lutMaxVal"\:1867.0,"lutGammaVal"\:0.0,"tifFileName"\:"0000983_01_Chemi.TIF","imageId"\:"0000983","imageName"\:"0000983","acqTimeStamp"\:{"FormattedTime"\:"2024-04-09T19\:22\:51.7895765-05\:00"},"channelName"\:"Chemi","scanChannels"\:"Chemi, RGBEpi","scanComment"\:"","instrumentModel"\:"Odyssey M","instrumentName"\:"LICOR-ODM-0209","instrumentVersion"\:"1.0.8","acquisitionSoftware"\:"LI-COR\u00AE Acquisition Software v1.1.0.61","scanIntegrationTimes"\:"2 minutes","scanIntensities"\:"","scanQuality"\:"","scanResolution"\:"100 \u00B5m","scanFocusOffset"\:"0.00 mm","scanArea"\:"X\: 0.1 Y\: 8.9 W\: 14.0 H\: 9.0","scanSensitivity"\:"","scanCustom1"\:"","scanCustom2"\:"","scanCustom3"\:"","scanProject"\:"","scanExperiment"\:"","user"\:"yensi","imageModifications"\:"","detectionLabel"\:"Undefined","plateSlidePosition"\:"1","applicationType"\:"Membrane","plateType"\:"None","organization"\:"","treatment"\:"","cellLine"\:"","lasDataFolder"\:"C\:\\\\Users\\\\LI-COR Odyssey-M\\\\Desktop\\\\why","importedFromZipFileName"\:"","entryFileName"\:"Entry-000428.image","applicationTypes"\:["Undefined"],"customFieldsMap"\:{},"uniqueKey"\:"dac2d156a7a265a0b29f9a4c79a78d596088b88651a5a75d741d5231831181e9","acquisitionKey"\:"1ed79844b849025b3c7a5ba5a152d49277f88289228a6b329e149ad6d475246e","usesTiffHashForKey"\:true,"imageDisplayMode"\:"BlackOnWhite","imageState"\:"Completed","rgbSaturationMult"\:1.0,"rgbAlphaBlend"\:0.5,"imageArchived"\:false,"imageScanStopped"\:false}
+ProjInfo=
+InstrumentName=LICOR-ODM-0209
+Remarks=
+FileVersion=ACQ VERSION 2.0
+PlateType=None
+ImageId=0000983_01
+ChannelNames=Chemi, RGBEpi
+X=1.0
+Y=89.0
+Height=90.0
+RGBEpi_ChannelSettings=501, 1500, 19000, 0, 0, 0, 0
+Width=140.0
+RGBEpi_ImageLibraryEntry={"lutMinVal"\:1500.0,"lutMaxVal"\:19000.0,"lutGammaVal"\:0.0,"tifFileName"\:"0000983_01_RGBEpi.TIF","imageId"\:"0000983","imageName"\:"0000983","acqTimeStamp"\:{"FormattedTime"\:"2024-04-09T19\:22\:51.7895765-05\:00"},"channelName"\:"RGBEpi","scanChannels"\:"Chemi, RGBEpi","scanComment"\:"","instrumentModel"\:"Odyssey M","instrumentName"\:"LICOR-ODM-0209","instrumentVersion"\:"1.0.8","acquisitionSoftware"\:"LI-COR\u00AE Acquisition Software v1.1.0.61","scanIntegrationTimes"\:"","scanIntensities"\:"","scanQuality"\:"","scanResolution"\:"100 \u00B5m","scanFocusOffset"\:"0.00 mm","scanArea"\:"X\: 0.1 Y\: 8.9 W\: 14.0 H\: 9.0","scanSensitivity"\:"","scanCustom1"\:"","scanCustom2"\:"","scanCustom3"\:"","scanProject"\:"","scanExperiment"\:"","user"\:"yensi","imageModifications"\:"","detectionLabel"\:"Undefined","plateSlidePosition"\:"1","applicationType"\:"Membrane","plateType"\:"None","organization"\:"","treatment"\:"","cellLine"\:"","lasDataFolder"\:"C\:\\\\Users\\\\LI-COR Odyssey-M\\\\Desktop\\\\why","importedFromZipFileName"\:"","entryFileName"\:"Entry-000429.image","applicationTypes"\:["Undefined"],"customFieldsMap"\:{},"uniqueKey"\:"b6ec41f9d52268e4536c9296b58a1e05442940b27e9e337a3bf03931ddf3014a","acquisitionKey"\:"1ed79844b849025b3c7a5ba5a152d49277f88289228a6b329e149ad6d475246e","usesTiffHashForKey"\:true,"imageDisplayMode"\:"RGB","imageState"\:"Completed","rgbSaturationMult"\:1.0,"rgbAlphaBlend"\:0.5,"imageArchived"\:false,"imageScanStopped"\:false}
+IntegrationTimes=2 minutes
+Chemi_ChannelSettings=500, 132, 1867, 0, 0, 0, 0
+AcqResolution=100 \u00B5m
+Experiment=
+TimeStamp=2024, 3, 9, 19, 22, 51, 789
+CustomField1=
+ApplicationType=Membrane
+ImageName=0000983
+CustomField2=
+AcquireTimeZoneId=America/Chicago
+FileType=LI-COR Image Studio Acquisition File
+ImageModifications=
+InstrumentVersion=1.0.8
+ChannelFileNames=0000983_01_Chemi.TIF, 0000983_01_RGBEpi.TIF
+CustomField0=

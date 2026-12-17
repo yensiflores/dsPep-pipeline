@@ -31,17 +31,17 @@ an Ellman's free-thiol read-out for disulphide-staple quality control.
   pET-24b(+) backbone; the ccdB cassette is replaced by the peptide-encoding
   sequence during IVA cloning)
 - `data/` — sequence-free source data, organised by figure:
-  `Figure2_SourceData/` (cloning gels, qPCR traces, transformation OD),
-  `Figure3_SourceData/` (secretion densitometry),
-  `Figure4_sFigure3_SourceData/` (SEC yield table, keyed by design ID/target),
-  `Figure5_sFigure4_SourceData/` (Ellman's data + merged SEC/Ellman table),
-  `Figure6_SourceData/` (SPR sensorgrams for the representative Figure 6 designs; measured + 1:1 global fit),
-  `sFigure1_lysis-SDS-PAGE/` (DOC vs sucrose lysis gels),
-  `sFigure2_temperature_gels/` (secretion-signal temperature series). Several
+  `Figure2 - source data/` (cloning gels, qPCR traces, transformation OD),
+  `Figure3 - source data/` (secretion densitometry),
+  `Figure4 - source data/` (SEC yield table, keyed by design ID/target),
+  `Figure5 - source data/` (Ellman's data + merged SEC/Ellman table),
+  `Figure6 - source data/` (SPR sensorgrams for the representative Figure 6 designs; measured + 1:1 global fit),
+  `Figure3 figure supplement 1 - source data/` (DOC vs sucrose lysis gels),
+  `Figure3 figure supplement 2 - source data/` (secretion-signal temperature series). Several
   folders carry their own README.
 - `protocols/` — step-by-step wet-lab protocols (IVA cloning, expression &
   purification, Ellman's free-thiol assay); see `protocols/README.md`. The Figure 3B
-  densitometry method is in `data/Figure3_SourceData/densitometry_method.pdf`.
+  densitometry method is in `data/Figure3 - source data/Figure3B - densitometry method.md`.
 - `examples/example_peptides.fasta` — a small **synthetic** example input
 - `figures/` — the published Figure 1–6 as rendered (anonymised), so the source
   data and scripts can be checked against what the paper shows
@@ -60,18 +60,18 @@ Run the notebooks in order; intermediate/derived files are written to
   synthetic `examples/example_peptides.fasta` and writes `pcr_input.csv`;
   notebook 2 consumes that plus the `construct/` plasmid to simulate the
   assembly and translate the His6–SUMO–peptide ORF; notebook 4 reads the
-  Ellman's data in `data/Figure5_sFigure4_SourceData/ellmans_raw/` and reproduces the
+  Ellman's data in `data/Figure5 - source data/ellmans raw/` and reproduces the
   standard curve and free-thiol table. The constant IVA adapter / primer-binding
   / T7 / RBS sequences these notebooks use are part of the **public construct
   backbone** in `construct/` — no peptide design sequences are involved.
 - **Figure 4 regenerates directly from the deposit.** `code/figure_scripts/regenerate_sec_figures.py` reads the anonymised, sequence-free
-  `data/Figure4_sFigure3_SourceData/Figure4_SEC_traces_60variants_ANON.h5` (per-well SEC
+  `data/Figure4 - source data/Figure4A - SEC traces REDACTED.h5` (per-well SEC
   traces + yields) and redraws Figure 4 A-C, plus supplementary Figure 3 (MW vs retention), with no external inputs. **Notebook 3** documents
   the upstream step that produced those traces from raw HPLC chromatograms, using the
   third-party SAPP_DMX engine (github.com/bwicky/SAPP_DMX) plus raw traces and a column
   calibration; that step, not the figure, is what needs external inputs. See
   `code/REPRODUCE_figure4_SEC.md`.
-- **Figure 6 (SPR) regenerates directly from the deposit.** `code/figure_scripts/regenerate_figure6_SPR.py` reads the single-cycle-kinetics sensorgrams in `data/Figure6_SourceData/` (one tab-delimited file per panel: measured response and global 1:1 fit) and redraws the Figure 6 panels. No external inputs or withheld sequences are required.
+- **Figure 6 (SPR) regenerates directly from the deposit.** `code/figure_scripts/regenerate_figure6_SPR.py` reads the single-cycle-kinetics sensorgrams in `data/Figure6 - source data/` (one tab-delimited file per panel: measured response and global 1:1 fit) and redraws the Figure 6 panels. No external inputs or withheld sequences are required.
 
 ## Important notes on scope
 - **Designed peptide sequences are not included.** The peptide amino-acid
@@ -106,5 +106,5 @@ If you use this pipeline, please cite the manuscript and this deposit
 `CITATION.cff`), and cite **SAPP_DMX** (above) if you use the SEC analysis.
 
 ## Version history
-- v3 (2026-09-29): added Figure 6 SPR source data (`data/Figure6_SourceData/`); wording clean-up.
+- v3 (2026-09-29): added Figure 6 SPR source data (`data/Figure6 - source data/`); wording clean-up.
 - v1.1.0: initial public release.
