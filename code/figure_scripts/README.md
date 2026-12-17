@@ -10,7 +10,7 @@ Each reads only deposited, anonymised data and writes its output next to itself.
 
 | Script | Figure / panel |
 |--------|----------------|
-| `Figure5_stacked_AB_generation.py` | **Figure 5 (authoritative).** A: free cysteine by target; B: free cysteine vs SEC yield. Published palette and panel order (Target 2, 4, 5, 7, 8, 9). Reads `../../data/Figure5 - source data/Figure5AB - SEC and Ellman merged.csv`. |
+| *(Figure 5 is drawn by `../../data/Figure5 - source data/Figure5AB - figure generation.py`, beside its data.)* | |
 | `regenerate_figure6_SPR.py` | Figure 6 — SPR sensorgrams (measured + global 1:1 fit). Reads `../../data/Figure6 - source data/`. |
 | `../../data/Figure2 - source data/Figure2C - cloning efficiency data/Figure2Ci and 2Cii - figure generation.py` | Figure 2 D/E — transformation OD600 heatmap + cPCR/Sanger pass rates. Reads `the three per-assay CSVs beside it` beside it. |
 | `../../data/Figure3 - source data/Figure3B - densitometry analysis.py` | Figure 3B — temperature-gel densitometry. Reads the gel image + box JSON beside it. |
@@ -32,6 +32,6 @@ Each script carries a `PROVENANCE` header stating exactly what it needs.
 
 Earlier drafts held three scripts that each drew Figure 5 with a different target
 order, so the same target changed colour between them. This is resolved:
-**`Figure5_stacked_AB_generation.py` is the sole authoritative Figure 5 script** —
+| *(Figure 5 is drawn by `../../data/Figure5 - source data/Figure5AB - figure generation.py`, beside its data.)* | |
 it reproduces the published panels, palette and order. The superseded variants
 (`fig5_panelAB_generation.py`, `fig5_panelA_generation.py`) have been removed.
