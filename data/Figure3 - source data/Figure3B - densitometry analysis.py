@@ -20,7 +20,7 @@ from PIL import Image
 from collections import defaultdict
 
 # Defaults resolve relative to this script, so it runs with no arguments from
-# anywhere. The temperature montage lives in the sFigure2 folder; the box
+# anywhere. The temperature montage lives in the Figure3 figure supplement 2 folder; the box
 # coordinates sit next to this script. Output goes to a *_regenerated.csv so a
 # reproduction run never overwrites the published densitometry_pct_total_lane.csv
 # (the two agree to within ~0.5%, i.e. rounding, as expected for pixel densitometry).

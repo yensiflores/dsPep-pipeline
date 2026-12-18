@@ -1,7 +1,7 @@
 """
 Figure 2 panels D and E generation for dsPep methods paper.
 
-Data layout assumptions for Panel D (transformation OD600 heatmap):
+Data layout assumptions for Panel C(i) (transformation OD600 heatmap):
 - Source: the three per-assay files beside this script, one row per plate well:
   "Figure2C - OD600 per well.csv", "Figure2C - colony PCR per well.csv" and
   "Figure2C - Sanger per well.csv".
@@ -31,7 +31,7 @@ Data layout assumptions for Panel D (transformation OD600 heatmap):
 - The 24 wells of each condition are flattened in row-major order
   (row1-col1..col12 then row2-col1..col12) to give the 24-column x-axis.
 
-Panel E (cPCR and Sanger outcomes):
+Panel C(ii) (cPCR and Sanger outcomes):
 - Read from the PCR and SANGER blocks of the same CSV, which use the same
   plate layout as the OD block, so rows A-H map to conditions as above.
 - Colony PCR is reported out of 22 sample wells per condition, scored lane by
@@ -80,11 +80,11 @@ OUT_DIR.mkdir(parents=True, exist_ok=True)
 # Plate column 7 is a control column (blank / pUC), not a transformation
 # sample, so it is excluded from every count and statistic below. That leaves
 # 22 sample wells per condition for OD600 and 16 scored wells for the screens.
-# Panel D still displays those wells, in grey and off the colour scale, so that
+# Panel C(i) still displays those wells, in grey and off the colour scale, so that
 # a reader can see controls were run; panel E leaves them out entirely.
 CONTROL_COLUMN = 7
 
-# Panel D keeps the control wells visible but off the OD600 scale, in grey.
+# Panel C(i) keeps the control wells visible but off the OD600 scale, in grey.
 CONTROL_GREY = "#bdbdbd"
 
 # Labels match the plate-map panel and the figure legend exactly, so the two
@@ -97,7 +97,7 @@ CONDITIONS = [
 ]
 
 # ---------------------------------------------------------------------------
-# Panel D : OD600 heatmap
+# Panel C(i) : OD600 heatmap
 # ---------------------------------------------------------------------------
 def _rows(path):
     """Return {well_id -> row} for one of the per-assay files."""
@@ -160,7 +160,7 @@ def plot_panel_D():
     cbar.set_label("OD600", rotation=90, labelpad=6)
     cbar.outline.set_visible(False)
 
-    out = OUT_DIR / "fig2_panelD_transformation.svg"
+    out = OUT_DIR / "fig2_panelCi_transformation.svg"
     plt.savefig(out, format="svg", bbox_inches="tight")
     plt.close(fig)
     print(f"Wrote {out}")
@@ -174,7 +174,7 @@ def plot_panel_D():
 
 
 # ---------------------------------------------------------------------------
-# Panel E : colony PCR (22 wells) and Sanger (16 wells) outcomes
+# Panel C(ii) : colony PCR (22 wells) and Sanger (16 wells) outcomes
 # ---------------------------------------------------------------------------
 def sanger_calls(rows_wanted):
     """Sanger calls for the sample wells of a row-pair, controls excluded.
@@ -288,7 +288,7 @@ def plot_panel_E():
     # with it. The n/N on every bar carries the denominators here.
     print(f"    caption needs: wrong-size bands n={n_wrong}, mutated n={n_mut}")
 
-    out = OUT_DIR / "fig2_panelE_passrates.svg"
+    out = OUT_DIR / "fig2_panelCii_passrates.svg"
     plt.savefig(out, format="svg", bbox_inches="tight")
     plt.savefig(out.with_suffix(".png"), format="png", dpi=400, bbox_inches="tight")
     plt.close(fig)

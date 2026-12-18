@@ -64,9 +64,9 @@ Run the notebooks in order; intermediate/derived files are written to
   standard curve and free-thiol table. The constant IVA adapter / primer-binding
   / T7 / RBS sequences these notebooks use are part of the **public construct
   backbone** in `construct/` — no peptide design sequences are involved.
-- **Figure 4 regenerates directly from the deposit.** `code/figure_scripts/regenerate_sec_figures.py` reads the anonymised, sequence-free
+- **Figure 4 regenerates directly from the deposit.** `data/Figure4 - source data/Figure4ABC and figure supplement 1 - figure generation.py` reads the anonymised, sequence-free
   `data/Figure4 - source data/Figure4A - SEC traces REDACTED.h5` (per-well SEC
-  traces + yields) and redraws Figure 4 A-C, plus supplementary Figure 3 (MW vs retention), with no external inputs. **Notebook 3** documents
+  traces + yields) and redraws Figure 4 A-C, plus Figure 4—figure supplement 1 (MW vs retention), with no external inputs. **Notebook 3** documents
   the upstream step that produced those traces from raw HPLC chromatograms, using the
   third-party SAPP_DMX engine (github.com/bwicky/SAPP_DMX) plus raw traces and a column
   calibration; that step, not the figure, is what needs external inputs. See
