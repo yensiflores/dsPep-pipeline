@@ -63,7 +63,7 @@ def load():
         wells = {r["plate_well"]: r for r in csv.DictReader(fh)}
     with PCR_CSV.open(newline="") as fh:
         for r in csv.DictReader(fh):
-            wells[r["plate_well"]]["colony_pcr"] = r["call_2024_bench"]
+            wells[r["plate_well"]]["colony_pcr"] = r["call_gel"]
     return wells
 
 

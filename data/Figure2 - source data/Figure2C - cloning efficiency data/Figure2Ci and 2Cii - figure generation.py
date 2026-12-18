@@ -189,7 +189,7 @@ def sanger_calls(rows_wanted):
 
 def read_gel_calls():
     """Return {well -> call} from the gel-scoring column of the colony PCR file."""
-    return {w: r["call_2026_gel"].strip() for w, r in _rows(PCR_CSV).items()}
+    return {w: r["call_gel"].strip() for w, r in _rows(PCR_CSV).items()}
 
 
 def panel_E_counts():
