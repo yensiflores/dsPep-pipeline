@@ -2,7 +2,7 @@
 
 The SEC analysis notebook reproduces the Figure 4 panels (SEC traces, total
 soluble-yield distribution, aggregation/pooling statistics) from raw HPLC
-chromatograms. Unlike notebooks 1, 2 and 4, it is **not** fully self-contained,
+chromatograms. Unlike notebooks 1, 2 and 5, it is **not** fully self-contained,
 because two of its dependencies are not redistributed in this
 deposit:
 

@@ -22,7 +22,9 @@ an Ellman's free-thiol read-out for disulphide-staple quality control.
   - `3_sec_analysis.ipynb` — SEC trace alignment, per-well mapping, yield
     integration, and average-linkage hierarchical clustering (Figure 4)
   - `data/Figure5 - source data/ellmans raw/5_ellmans_analysis.ipynb` — Ellman's assay standard curve and free-thiol
-    quantification (Figure 5)
+    quantification (Figure 5). It sits beside the raw plate-reader data it
+    reads. There is no notebook 4: the deposit briefly carried this same
+    analysis twice, and the duplicate under `code/` was removed.
   - `REPRODUCE_figure4_SEC.md` — how to run notebook 3 for full reproduction
   - `figure_scripts/` — scripts that draw the figure panels (transparency only;
     see `figure_scripts/README.md` for which panels are final vs superseded)
@@ -56,10 +58,10 @@ cd code && jupyter notebook
 Run the notebooks in order; intermediate/derived files are written to
 `code/outputs/` (created on first run).
 
-- **Notebooks 1, 2 and 4 run end-to-end as shipped.** Notebook 1 reads the
+- **Notebooks 1, 2 and 5 run end-to-end as shipped.** Notebook 1 reads the
   synthetic `examples/example_peptides.fasta` and writes `pcr_input.csv`;
   notebook 2 consumes that plus the `construct/` plasmid to simulate the
-  assembly and translate the His6–SUMO–peptide ORF; notebook 4 reads the
+  assembly and translate the His6–SUMO–peptide ORF; notebook 5 reads the
   Ellman's data in `data/Figure5 - source data/ellmans raw/` and reproduces the
   standard curve and free-thiol table. The constant IVA adapter / primer-binding
   / T7 / RBS sequences these notebooks use are part of the **public construct
