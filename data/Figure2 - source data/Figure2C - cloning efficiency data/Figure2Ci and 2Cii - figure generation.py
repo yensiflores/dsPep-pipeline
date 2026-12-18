@@ -212,7 +212,7 @@ def panel_E_counts():
             n_pcr=len(calls), n_san=len(t),
             pcr_clear=calls.count("+"), pcr_faint=calls.count("f"),
             pcr_wrong=calls.count("x"), pcr_none=calls.count("-"),
-            correct=t.count("+"), mutated=t.count("M"), no_seq=t.count("-"),
+            correct=t.count("+"), mutated=t.count("M"), no_result=t.count("-"),
         ))
     return out
 
@@ -246,7 +246,11 @@ def plot_panel_E():
         n_pcr = r["n_pcr"]
         clear_pct = 100.0 * r["pcr_clear"] / n_pcr
         faint_pct = 100.0 * r["pcr_faint"] / n_pcr
-        seq = r["correct"] + r["mutated"]
+        # Every well carrying a call was sequenced: the blanks sit only in
+        # plate columns 2, 6 and 10, and sanger_calls() already drops them.
+        # A "-" is a read that did not return the correct sequence, not an
+        # absent one, so it belongs in the denominator.
+        seq = r["correct"] + r["mutated"] + r["no_result"]
         san_pct = 100.0 * r["correct"] / seq if seq else 0.0
 
         ax.bar(x[i] - bw / 2, clear_pct, bw, color=CLEAR,
@@ -290,12 +294,12 @@ def plot_panel_E():
     plt.close(fig)
     print(f"Wrote {out}")
     for r in d:
-        seq = r["correct"] + r["mutated"]
+        seq = r["correct"] + r["mutated"] + r["no_result"]
         pas = r["pcr_clear"] + r["pcr_faint"]
         print(f"    {r['label']:22s} colony PCR {pas}/{r['n_pcr']} = {100*pas/r['n_pcr']:.0f}%"
               f"  (clear {r['pcr_clear']}, faint {r['pcr_faint']}, wrong size {r['pcr_wrong']})"
               f"   Sanger {r['correct']}/{seq} = {100*r['correct']/seq if seq else 0:.0f}%"
-              f"  (mutated {r['mutated']}, never sequenced {r['no_seq']})")
+              f"  (mutated {r['mutated']}, no correct sequence {r['no_result']})")
 
 
 if __name__ == "__main__":
