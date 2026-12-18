@@ -38,4 +38,4 @@ in the file names or contents.
 ## Method
 Single-cycle-kinetics SPR with a 1:1 binding fit; each file's header lists that
 run's analyte concentration series. Instrument, buffer, capture and fitting
-details are given in the Methods of the associated manuscript (in preparation).
+details are given in the Methods of the associated manuscript.
