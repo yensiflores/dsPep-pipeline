@@ -2,7 +2,7 @@
 """
 Regenerate Figure 6 (SPR sensorgrams) from the deposited source data.
 
-Reads the tab-delimited single-cycle-kinetics exports in
+Reads the tab-delimited single-cycle-kinetics exports beside it in
     data/Figure6 - source data/
 (one file per panel; columns Measured_X, Measured_Y, Fitted_X, Fitted_Y)
 and reproduces the three-row Figure 6 layout:
@@ -17,10 +17,10 @@ no measurable binding are labelled "No detectable binding".
 
 Usage
 -----
-    python regenerate_figure6_SPR.py            # uses ../../data/Figure6 - source data
-    python regenerate_figure6_SPR.py <data_dir> # or point at the data folder
+    python "Figure6ABC - figure generation.py"            # reads this folder
+    python "Figure6ABC - figure generation.py" <data_dir> # or point elsewhere
 
-Outputs Figure6_SPR.png (300 dpi) and Figure6_SPR.svg next to this script.
+Outputs Figure6_SPR.png (300 dpi) and Figure6_SPR.svg to "Figure6 - generated".
 """
 from pathlib import Path
 import sys
@@ -33,9 +33,10 @@ mpl.rcParams["svg.fonttype"] = "none"  # keep text as text in the SVG
 
 # ---- locate the source data (relative default, or first CLI argument) --------
 HERE = Path(__file__).resolve().parent
-DEFAULT_DATA = HERE.parent.parent / "data" / "Figure6 - source data"
+DEFAULT_DATA = HERE
 DATA = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_DATA
-OUT = HERE
+OUT = HERE / "Figure6 - generated"
+OUT.mkdir(exist_ok=True)
 
 # ---- panel definitions: file stem -> K_d annotation --------------------------
 # Anonymised codes only: T{target}-D{design}; "-sumo" = His6-SUMO construct,

@@ -14,9 +14,11 @@ Figure 6 (exported from Biacore Insight). One file per panel; tab-delimited .txt
 | `Figure6C - T3-D2 SUMO construct.txt`  | 6C | Target 3, design 2 | recombinant His6–SUMO-tagged construct (matched non-binder) |
 | `Figure6C - T3-D2 peptide.txt`         | 6C | Target 3, design 2 | peptide-only form (matched non-binder) |
 
-The panel titles in Figure 6 are the anonymised design codes (`T5-D1-sumo` and
-so on); `code/figure_scripts/regenerate_figure6_SPR.py` maps each code to the
-file above.
+`Figure6ABC - figure generation.py` sits beside these files and draws all three
+panels; run it with no arguments from this folder. The panel titles in Figure 6
+are the anonymised design codes (`T5-D1-sumo` and so on), which the script maps
+to the file names above. Its output goes to `Figure6 - generated/`, so a
+reproduction run never overwrites the deposited traces.
 
 ## Column format (each file)
 Tab-separated, four columns:

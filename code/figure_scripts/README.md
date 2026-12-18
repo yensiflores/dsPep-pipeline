@@ -10,7 +10,7 @@ Each reads only deposited, anonymised data and writes its output next to itself.
 
 | Script | Figure / panel |
 |--------|----------------|
-| `regenerate_figure6_SPR.py` | Figure 6 — SPR sensorgrams (measured + global 1:1 fit). Reads `../../data/Figure6 - source data/`. |
+| `../../data/Figure6 - source data/Figure6ABC - figure generation.py` | Figure 6 A–C — SPR sensorgrams (measured + global 1:1 fit). Reads the deposited traces beside it. |
 | `../../data/Figure2 - source data/Figure2C - cloning efficiency data/Figure2Ci and 2Cii - figure generation.py` | Figure 2 C(i)/C(ii) — transformation OD600 heatmap and cPCR/Sanger pass rates. Reads the three per-assay CSVs beside it. |
 | `../../data/Figure3 - source data/Figure3B - densitometry analysis.py` | Figure 3B — temperature-gel densitometry. Reads the gel image + box JSON beside it. |
 | `../../data/Figure4 - source data/Figure4ABC and figure supplement 1 - figure generation.py` | Figure 4 A–C + Figure 4—figure supplement 1 — SEC chromatogram overlay, yield histogram and per-target yields (Figure 4 A–C), plus MW vs retention. Reads the anonymised `Figure4A - SEC traces REDACTED.h5` beside it (per-well traces; target names anonymised, peptide sequences removed). |

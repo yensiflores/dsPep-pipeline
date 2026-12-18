@@ -33,7 +33,7 @@ to its own location.
 | `Figure4 - source data/Figure4ABC and figure supplement 1 - figure generation.py` | Figure 4 panels A, B and C, and figure supplement 1 |
 | `Figure5 - source data/Figure5B - merge SEC and Ellman.py` | the merged SEC and Ellman table |
 | `Figure5 - source data/Figure5AB - figure generation.py` | Figure 5 panels A and B, and figure supplement 1 |
-| `code/figure_scripts/regenerate_figure6_SPR.py` | all three Figure 6 panels, from `Figure6 - source data/` |
+| `Figure6 - source data/Figure6ABC - figure generation.py` | all three Figure 6 panels |
 
 Dependencies beyond numpy, pandas and matplotlib: `fastcluster`, `pytables`, `scipy`, `seaborn`.
 

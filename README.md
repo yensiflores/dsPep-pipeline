@@ -73,7 +73,7 @@ Run the notebooks in order; intermediate/derived files are written to
   third-party SAPP_DMX engine (github.com/bwicky/SAPP_DMX) plus raw traces and a column
   calibration; that step, not the figure, is what needs external inputs. See
   `code/REPRODUCE_figure4_SEC.md`.
-- **Figure 6 (SPR) regenerates directly from the deposit.** `code/figure_scripts/regenerate_figure6_SPR.py` reads the single-cycle-kinetics sensorgrams in `data/Figure6 - source data/` (one tab-delimited file per panel: measured response and global 1:1 fit) and redraws the Figure 6 panels. No external inputs or withheld sequences are required.
+- **Figure 6 (SPR) regenerates directly from the deposit.** `data/Figure6 - source data/Figure6ABC - figure generation.py` reads the single-cycle-kinetics sensorgrams beside it (one tab-delimited file per panel: measured response and global 1:1 fit) and redraws the Figure 6 panels. No external inputs or withheld sequences are required.
 
 ## Important notes on scope
 - **Designed peptide sequences are not included.** The peptide amino-acid
