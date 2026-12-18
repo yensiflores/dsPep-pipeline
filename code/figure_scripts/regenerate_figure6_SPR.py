@@ -3,7 +3,7 @@
 Regenerate Figure 6 (SPR sensorgrams) from the deposited source data.
 
 Reads the tab-delimited single-cycle-kinetics exports in
-    data/Figure6_SourceData/
+    data/Figure6 - source data/
 (one file per panel; columns Measured_X, Measured_Y, Fitted_X, Fitted_Y)
 and reproduces the three-row Figure 6 layout:
 
@@ -17,7 +17,7 @@ no measurable binding are labelled "No detectable binding".
 
 Usage
 -----
-    python regenerate_figure6_SPR.py            # uses ../../data/Figure6_SourceData
+    python regenerate_figure6_SPR.py            # uses ../../data/Figure6 - source data
     python regenerate_figure6_SPR.py <data_dir> # or point at the data folder
 
 Outputs Figure6_SPR.png (300 dpi) and Figure6_SPR.svg next to this script.
@@ -33,7 +33,7 @@ mpl.rcParams["svg.fonttype"] = "none"  # keep text as text in the SVG
 
 # ---- locate the source data (relative default, or first CLI argument) --------
 HERE = Path(__file__).resolve().parent
-DEFAULT_DATA = HERE.parent.parent / "data" / "Figure6_SourceData"
+DEFAULT_DATA = HERE.parent.parent / "data" / "Figure6 - source data"
 DATA = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_DATA
 OUT = HERE
 
@@ -50,6 +50,20 @@ PANELS = {
     "T3-D2":        "No detectable\nbinding",
 }
 
+# ---- panel code -> deposited file name ---------------------------------------
+# The panel titles stay the anonymised codes above; the files carry the
+# deposit-wide naming (Figure<N><panel> - <description>), so the two are
+# mapped explicitly rather than derived from one another.
+FILES = {
+    "T5-D1-sumo":   "Figure6A - T5-D1 SUMO construct",
+    "T5-D1":        "Figure6A - T5-D1 peptide",
+    "T5-D1-linear": "Figure6A - T5-D1 linear control",
+    "T3-D1-sumo":   "Figure6B - T3-D1 SUMO construct",
+    "T3-D1":        "Figure6B - T3-D1 peptide",
+    "T3-D2-sumo":   "Figure6C - T3-D2 SUMO construct",
+    "T3-D2":        "Figure6C - T3-D2 peptide",
+}
+
 MEASURED = "#8C8C8C"   # grey, dashed
 FIT = "black"          # global 1:1 fit
 LW = 1.5               # shared line weight (measured == fit, per final figure)
@@ -58,7 +72,7 @@ LW = 1.5               # shared line weight (measured == fit, per final figure)
 def load(stem):
     """Return (measured_x, measured_y, fit_x, fit_y) from a source file."""
     mx, my, fx, fy = [], [], [], []
-    with open(DATA / f"{stem}.txt", encoding="utf-8-sig") as fh:
+    with open(DATA / f"{FILES[stem]}.txt", encoding="utf-8-sig") as fh:
         next(fh)  # header row (run/channel/flow-cell/cycle + conc series)
         for ln in fh:
             p = ln.rstrip("\n").split("\t")

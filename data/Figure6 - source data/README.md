@@ -4,15 +4,19 @@ Single-cycle-kinetics SPR sensorgrams for the representative designs shown in
 Figure 6 (exported from Biacore Insight). One file per panel; tab-delimited .txt.
 
 ## Files
-| File | Design | Format |
-|------|--------|--------|
-| T5-D1-sumo.txt   | Target 5, design 1 | recombinant His6–SUMO-tagged construct |
-| T5-D1.txt        | Target 5, design 1 | peptide-only form |
-| T5-D1-linear.txt | Target 5, design 1 | unconstrained linear peptide (negative control) |
-| T3-D1-sumo.txt   | Target 3, design 1 | recombinant His6–SUMO-tagged construct |
-| T3-D1.txt        | Target 3, design 1 | peptide-only form |
-| T3-D2-sumo.txt   | Target 3, design 2 | recombinant His6–SUMO-tagged construct (matched non-binder) |
-| T3-D2.txt        | Target 3, design 2 | peptide-only form (matched non-binder) |
+| File | Panel | Design | Format |
+|------|-------|--------|--------|
+| `Figure6A - T5-D1 SUMO construct.txt`  | 6A | Target 5, design 1 | recombinant His6–SUMO-tagged construct |
+| `Figure6A - T5-D1 peptide.txt`         | 6A | Target 5, design 1 | peptide-only form |
+| `Figure6A - T5-D1 linear control.txt`  | 6A | Target 5, design 1 | unconstrained linear peptide (negative control) |
+| `Figure6B - T3-D1 SUMO construct.txt`  | 6B | Target 3, design 1 | recombinant His6–SUMO-tagged construct |
+| `Figure6B - T3-D1 peptide.txt`         | 6B | Target 3, design 1 | peptide-only form |
+| `Figure6C - T3-D2 SUMO construct.txt`  | 6C | Target 3, design 2 | recombinant His6–SUMO-tagged construct (matched non-binder) |
+| `Figure6C - T3-D2 peptide.txt`         | 6C | Target 3, design 2 | peptide-only form (matched non-binder) |
+
+The panel titles in Figure 6 are the anonymised design codes (`T5-D1-sumo` and
+so on); `code/figure_scripts/regenerate_figure6_SPR.py` maps each code to the
+file above.
 
 ## Column format (each file)
 Tab-separated, four columns:
