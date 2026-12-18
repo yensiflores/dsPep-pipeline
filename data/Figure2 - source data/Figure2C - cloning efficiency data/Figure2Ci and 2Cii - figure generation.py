@@ -220,54 +220,69 @@ def panel_E_counts():
 def plot_panel_E():
     d = panel_E_counts()
     labels = [r["label"] for r in d]
-    n_pcr, n_san = d[0]["n_pcr"], d[0]["n_san"]
     x = np.arange(len(labels))
     bw = 0.36
 
-    # Blue family: colony PCR. Orange family: Sanger. Near-white: no result.
+    # Percentages, each against its own denominator, and that denominator is
+    # printed on the bar. Colony PCR is scored against every screened well;
+    # Sanger against the wells actually read, because a well that was never
+    # sequenced is not a failed sequence.
+    #
+    # Nothing absent is stacked into a bar. The earlier version carried a
+    # "not sequenced" segment in the same near-white as "no band", so one
+    # colour meant two different things and the legend could only name one
+    # of them.
+    #
+    # Blue family: colony PCR, split by band strength. Orange: Sanger.
     # No hatching: matplotlib writes hatch fills as SVG <pattern> elements,
     # which Illustrator does not import, so the fill arrives empty. The
-    # distinction is carried by lightness instead, which also means the panel
-    # survives greyscale printing, and paler reads as weaker evidence.
-    cpcr_segs = [("Colony PCR, clear band", "pcr_clear", "#2f5f8f", ""),
-                 ("Colony PCR, faint band", "pcr_faint", "#6f9ccb", ""),
-                 ("Band at the wrong size", "pcr_wrong", "#c3d2e0", ""),
-                 ("Colony PCR, no band", "pcr_none", "#f0f0f0", "")]
-    sang_segs = [("Sequence correct", "correct", "#d97a3e", ""),
-                 ("Mutated", "mutated", "#8c4a1e", ""),
-                 ("Sanger, not sequenced", "no_seq", "#f0f0f0", "")]
+    # distinction is carried by lightness, which also survives greyscale.
+    CLEAR, FAINT, ORANGE = "#2f5f8f", "#6f9ccb", "#d97a3e"
+    box = dict(boxstyle="round,pad=0.12", facecolor="white",
+               edgecolor="none", alpha=0.85)
 
     fig, ax = plt.subplots(figsize=(4.8, 3.1))
-    for xoff, segs in ((-bw / 2, cpcr_segs), (bw / 2, sang_segs)):
-        bottom = np.zeros(len(d))
-        for name, key, colour, hatch in segs:
-            vals = np.array([r[key] for r in d], dtype=float)
-            if vals.sum() == 0:
-                continue          # a category nobody scored gets no legend entry
-            ax.bar(x + xoff, vals, bw, bottom=bottom, label=name,
-                   color=colour, edgecolor="black", linewidth=0.5, hatch=hatch)
-            bottom += vals
+    for i, r in enumerate(d):
+        n_pcr = r["n_pcr"]
+        clear_pct = 100.0 * r["pcr_clear"] / n_pcr
+        faint_pct = 100.0 * r["pcr_faint"] / n_pcr
+        seq = r["correct"] + r["mutated"]
+        san_pct = 100.0 * r["correct"] / seq if seq else 0.0
 
-    # Two headline numbers per condition: colony PCR positives and correct reads.
-    for xi, r in zip(x, d):
-        box = dict(boxstyle="round,pad=0.12", facecolor="white",
-                   edgecolor="none", alpha=0.85)
-        ax.text(xi - bw / 2, r["pcr_clear"] + r["pcr_faint"] + 0.35,
-                str(r["pcr_clear"] + r["pcr_faint"]), ha="center", va="bottom",
-                fontsize=7, bbox=box, zorder=5)
-        ax.text(xi + bw / 2, r["correct"] + 0.35, str(r["correct"]),
+        ax.bar(x[i] - bw / 2, clear_pct, bw, color=CLEAR,
+               edgecolor="black", linewidth=0.5,
+               label="Colony PCR, clear band" if i == 0 else None)
+        ax.bar(x[i] - bw / 2, faint_pct, bw, bottom=clear_pct, color=FAINT,
+               edgecolor="black", linewidth=0.5,
+               label="Colony PCR, faint band" if i == 0 else None)
+        ax.bar(x[i] + bw / 2, san_pct, bw, color=ORANGE,
+               edgecolor="black", linewidth=0.5,
+               label="Sequence correct" if i == 0 else None)
+
+        ax.text(x[i] - bw / 2, clear_pct + faint_pct + 1.8,
+                f"{r['pcr_clear'] + r['pcr_faint']}/{n_pcr}",
+                ha="center", va="bottom", fontsize=7, bbox=box, zorder=5)
+        ax.text(x[i] + bw / 2, san_pct + 1.8, f"{r['correct']}/{seq}",
                 ha="center", va="bottom", fontsize=7, bbox=box, zorder=5)
 
-    ax.set_ylim(0, n_pcr + 4)
-    ax.set_yticks(range(0, n_pcr + 1, 4))
-    ax.set_ylabel(f"Wells ({n_pcr} colony PCR, {n_san} Sanger)")
+    n_wrong = sum(r["pcr_wrong"] for r in d)
+    n_mut = sum(r["mutated"] for r in d)
+
+    ax.set_ylim(0, 116)
+    ax.set_yticks(range(0, 101, 20))
+    ax.set_ylabel("Pass rate (%)")
     ax.set_xticks(x)
     ax.set_xticklabels(labels, rotation=20, ha="right")
     ax.set_title("Rosetta-gami 2 needs the higher cell volume; BL21 does not")
     ax.yaxis.grid(True, linestyle="--", linewidth=0.5, color="#bbb", alpha=0.6)
     ax.set_axisbelow(True)
     ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.34),
-              ncol=2, fontsize=7)
+              ncol=3, fontsize=7)
+    # The basis of each percentage, and what counts as a failure, belong in
+    # the figure caption rather than on the panel: set small enough to fit
+    # under the legend they are unreadable at column width, and they collide
+    # with it. The n/N on every bar carries the denominators here.
+    print(f"    caption needs: wrong-size bands n={n_wrong}, mutated n={n_mut}")
 
     out = OUT_DIR / "fig2_panelE_passrates.svg"
     plt.savefig(out, format="svg", bbox_inches="tight")
@@ -275,10 +290,12 @@ def plot_panel_E():
     plt.close(fig)
     print(f"Wrote {out}")
     for r in d:
-        print(f"    {r['label']:22s} colony PCR {r['pcr_clear'] + r['pcr_faint']}/{r['n_pcr']}"
-              f" (clear {r['pcr_clear']}, faint {r['pcr_faint']}, wrong size {r['pcr_wrong']})"
-              f"   Sanger correct {r['correct']}/{r['n_san']}"
-              f"  mutated {r['mutated']}  not sequenced {r['no_seq']}")
+        seq = r["correct"] + r["mutated"]
+        pas = r["pcr_clear"] + r["pcr_faint"]
+        print(f"    {r['label']:22s} colony PCR {pas}/{r['n_pcr']} = {100*pas/r['n_pcr']:.0f}%"
+              f"  (clear {r['pcr_clear']}, faint {r['pcr_faint']}, wrong size {r['pcr_wrong']})"
+              f"   Sanger {r['correct']}/{seq} = {100*r['correct']/seq if seq else 0:.0f}%"
+              f"  (mutated {r['mutated']}, never sequenced {r['no_seq']})")
 
 
 if __name__ == "__main__":
