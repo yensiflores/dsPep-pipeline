@@ -12,6 +12,10 @@
 
 ## Order to run them
 
+`5_ellmans_analysis.ipynb` is the only Ellman's notebook in the deposit. It reads the
+plate-reader workbook, the layout and the cysteine standards from the folder it sits in,
+and writes its outputs to `ellmans raw/outputs/`.
+
 1. `5_ellmans_analysis.ipynb` in `ellmans raw/` turns the raw plate-reader
    workbook into `Fig5_standards_output.csv` and `Fig5_unknowns_output.csv`.
 2. `Figure5B - merge SEC and Ellman.py` joins the unknowns to the SEC table in

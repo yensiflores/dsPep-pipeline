@@ -21,7 +21,7 @@ an Ellman's free-thiol read-out for disulphide-staple quality control.
   - `2_cloning_qc.ipynb` — in-silico assembly/ORF check of the IVA product
   - `3_sec_analysis.ipynb` — SEC trace alignment, per-well mapping, yield
     integration, and average-linkage hierarchical clustering (Figure 4)
-  - `4_ellmans_analysis.ipynb` — Ellman's assay standard curve and free-thiol
+  - `data/Figure5 - source data/ellmans raw/5_ellmans_analysis.ipynb` — Ellman's assay standard curve and free-thiol
     quantification (Figure 5)
   - `REPRODUCE_figure4_SEC.md` — how to run notebook 3 for full reproduction
   - `figure_scripts/` — scripts that draw the figure panels (transparency only;
