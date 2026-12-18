@@ -57,5 +57,17 @@
       "scheme": "url",
       "resource_type": "software"
     }
+  ],
+  "contributors": [
+    {
+      "name": "Flores Bueso, Yensi",
+      "type": "ContactPerson",
+      "affiliation": "CancerResearch@UCC, University College Cork, Ireland; Institute for Protein Design, University of Washington, USA"
+    },
+    {
+      "name": "Bhardwaj, Gaurav",
+      "type": "ContactPerson",
+      "affiliation": "Institute for Protein Design, University of Washington, USA"
+    }
   ]
 }

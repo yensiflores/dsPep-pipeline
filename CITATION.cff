@@ -26,6 +26,13 @@ authors:
   - family-names: "Bhardwaj"
     given-names: "Gaurav"
     affiliation: "Institute for Protein Design, University of Washington, USA"
+contact:
+  - family-names: "Flores Bueso"
+    given-names: "Yensi"
+    affiliation: "CancerResearch@UCC, University College Cork, Ireland; Institute for Protein Design, University of Washington, USA"
+  - family-names: "Bhardwaj"
+    given-names: "Gaurav"
+    affiliation: "Institute for Protein Design, University of Washington, USA"
 version: "v4"
 date-released: "2026-12-17"
 doi: "10.5281/zenodo.25358854"
